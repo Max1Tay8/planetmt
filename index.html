@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PlanetMT — Planetary model of the solar system</title>
+<meta name="description" content="PlanetMT — интерактивная планетарная модель Солнечной системы с регулировкой количества планет и скорости обращения.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <header>
+    <h1>PlanetMT</h1>
+    <p>Planetary model of the solar system</p>
+  </header>
+
+  <section class="controls">
+    <label for="planetCount">
+      Planets: <span id="planetCountValue">8</span>
+      <input id="planetCount" type="range" min="1" max="12" value="8">
+    </label>
+
+    <label for="speed">
+      Speed: <span id="speedValue">1.0×</span>
+      <input id="speed" type="range" min="0" max="5" step="0.1" value="1">
+    </label>
+
+    <button id="pauseButton" type="button">Pause</button>
+    <button id="resetButton" type="button">Reset</button>
+  </section>
+
+  <section class="canvas-wrap">
+    <canvas id="solarSystem" width="900" height="600" aria-label="Анимированная модель Солнечной системы"></canvas>
+  </section>
+
+  <p class="hint">Planets move in circular orbits. The dimensions and distances are simplified for clarity.</p>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
